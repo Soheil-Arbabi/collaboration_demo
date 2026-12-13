@@ -1,2 +1,6 @@
-collaboration demo project
-version 1.0
+Collaboration Demo Project
+Version 1.0
+
+Features:
+- Team collaboration
+- Project management
