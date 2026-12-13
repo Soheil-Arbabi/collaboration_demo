@@ -1,0 +1,2 @@
+collaboration demo project
+version 1.0
