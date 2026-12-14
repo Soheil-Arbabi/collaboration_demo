@@ -5,3 +5,11 @@ This project is used for practice.
 - open an issue
 -create a branch
 - pull request
+
+## Installation
+
+Clone the repository to your local computer.
+
+## Usage
+
+Open app.txt to view the project information.
