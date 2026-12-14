@@ -13,3 +13,7 @@ Clone the repository to your local computer.
 ## Usage
 
 Open app.txt to view the project information.
+
+## Continuous Integration
+
+GitHub Actions automatically runs checks on pushes and pull requests.
