@@ -2,5 +2,7 @@ Collaboration Demo Project
 Version 1.0
 
 Features:
-- Team collaboration
-- Project management
+- Team collaboration through issues and pull requests
+- Project management using branches
+- Code review before merging
+- Automated checks using GitHub Actions
